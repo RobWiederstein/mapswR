@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.6.40">
+<meta name="generator" content="quarto-1.5.57">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -89,12 +89,12 @@ div.csl-indent {
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dece3bd051e391dd7205a6b15f93dc59.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-ed04999718f06b735b1f8009dce43b94.css" rel="prefetch" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark.css" rel="prefetch" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-3b647ff6961a1cb76cc6edada3106893.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-cd5b18ffbe63931ade57f18def88ab1e.min.css" rel="prefetch" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap.min.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark.min.css" rel="prefetch" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
 <script src="../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
 <link href="../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
 <link href="../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
@@ -371,19 +371,19 @@ div.csl-indent {
       <ul id="quarto-sidebar-section-6" class="collapse list-unstyled sidebar-section depth2 ">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../plotting/071-plotting.qmd" class="sidebar-item-text sidebar-link">
+  <a href="../plotting/071-plotting.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">071: Basic</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../plotting/072-plotting.qmd" class="sidebar-item-text sidebar-link">
+  <a href="../plotting/072-plotting.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">072: Advanced</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../plotting/073-plotting.qmd" class="sidebar-item-text sidebar-link">
+  <a href="../plotting/073-plotting.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">073: Hexagons</span></a>
   </div>
 </li>
@@ -391,13 +391,13 @@ div.csl-indent {
   </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../plotting/080-plotting.qmd" class="sidebar-item-text sidebar-link">
+  <a href="../plotting/080-plotting.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">080: FlowmapBlue</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../plotting/090-plotting.qmd" class="sidebar-item-text sidebar-link">
+  <a href="../plotting/090-plotting.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">090: Shiny</span></a>
   </div>
 </li>
@@ -500,7 +500,7 @@ Base vs.&nbsp;Graphics
 <p>The “sfg” above tells you where to look on the help page. You should be looking for the section marked as “## S3 method for class ‘sfg’”. The arguments listed there are options available for the plot. The “sfg” class is usually the first step in the progression of an object becoming an “sf” class object. And most GIS datasets that are imported will have the “sf” class assigned. For that reason, I’ve included a screenshot of the help page for the “## S3 method for class sf”.</p>
 <div class="cell" data-layout-align="center">
 <div class="cell-output-display">
-<div id="fig-plotting-base-intro-help-sf" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center" data-fig-pos="t">
+<div id="fig-plotting-base-intro-help-sf" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-pos="t" data-fig-align="center">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-plotting-base-intro-help-sf-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <a href="../images/plotting_intro_help_sf.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="Figure&nbsp;1: Screenshot of the plotting help page and the ellipses within the function arguments."><img src="../images/plotting_intro_help_sf.png" class="img-fluid quarto-figure quarto-figure-center figure-img" data-fig-pos="t" width="625"></a>
@@ -583,7 +583,7 @@ Figure&nbsp;1: Screenshot of the plotting help page and the ellipses within the 
 </div>
 <div class="cell" data-layout-align="center">
 <div class="cell-output-display">
-<div id="fig-plotting-base-intro-iceland-plain-show" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center" data-fig-pos="t">
+<div id="fig-plotting-base-intro-iceland-plain-show" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-pos="t" data-fig-align="center">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-plotting-base-intro-iceland-plain-show-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <a href="../images/plotting_intro_iceland.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-2" title="Figure&nbsp;2: Iceland plotted from a simple, easy command."><img src="../images/plotting_intro_iceland.jpg" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:50.0%" data-fig-pos="t"></a>
@@ -702,7 +702,7 @@ Saved Plots vs.&nbsp;Viewer Window
 </div>
 <div class="cell" data-layout-align="center">
 <div class="cell-output-display">
-<div id="fig-plotting-base-intro-iceland-enhanced-show" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center" data-fig-pos="t">
+<div id="fig-plotting-base-intro-iceland-enhanced-show" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-pos="t" data-fig-align="center">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-plotting-base-intro-iceland-enhanced-show-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <a href="../images/plotting_intro_iceland_enhanced.png" class="lightbox" data-gallery="quarto-lightbox-gallery-3" title="Figure&nbsp;3: Illustration of maximizing base plot arguments to produce a better quality map."><img src="../images/plotting_intro_iceland_enhanced.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:50.0%" data-fig-pos="t"></a>
@@ -758,7 +758,7 @@ Figure&nbsp;3: Illustration of maximizing base plot arguments to produce a bette
 </dl>
 </div>
 <div class="cell-output-display">
-<div id="fig-plotting-base-intro-poor-way" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center" data-fig-pos="t">
+<div id="fig-plotting-base-intro-poor-way" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-pos="t" data-fig-align="center">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-plotting-base-intro-poor-way-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <a href="../figures/fig-plotting-base-intro-poor-way-1.png" class="lightbox" data-gallery="quarto-lightbox-gallery-4" title="Figure&nbsp;4: Side-by-side comparison showing the persistence of the red color parameter across plots."><img src="../figures/fig-plotting-base-intro-poor-way-1.png" class="img-fluid quarto-figure quarto-figure-center figure-img" data-fig-pos="t" width="672"></a>
@@ -794,7 +794,7 @@ Figure&nbsp;4: Side-by-side comparison showing the persistence of the red color 
 </dl>
 </div>
 <div class="cell-output-display">
-<div id="fig-plotting-base-intro-better-way" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center" data-fig-pos="t">
+<div id="fig-plotting-base-intro-better-way" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-pos="t" data-fig-align="center">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-plotting-base-intro-better-way-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <a href="../figures/fig-plotting-base-intro-better-way-1.png" class="lightbox" data-gallery="quarto-lightbox-gallery-5" title="Figure&nbsp;5: Side-by-side comparison of plots showing the color parameter as temporary."><img src="../figures/fig-plotting-base-intro-better-way-1.png" class="img-fluid quarto-figure quarto-figure-center figure-img" data-fig-pos="t" width="672"></a>
@@ -847,7 +847,7 @@ Figure&nbsp;5: Side-by-side comparison of plots showing the color parameter as t
 </dl>
 </div>
 <div class="cell-output-display">
-<div id="fig-some-plot" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center" data-fig-pos="t">
+<div id="fig-some-plot" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-pos="t" data-fig-align="center">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-some-plot-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <a href="../figures/fig-some-plot-1.png" class="lightbox" data-gallery="quarto-lightbox-gallery-6" title="Figure&nbsp;6: Side-by-side comparison of Iceland Enhanced with robust use of options and Iceland Plain with minimal options."><img src="../figures/fig-some-plot-1.png" class="img-fluid quarto-figure quarto-figure-center figure-img" data-fig-pos="t" width="672"></a>
@@ -865,7 +865,7 @@ Figure&nbsp;6: Side-by-side comparison of Iceland Enhanced with robust use of op
 <p>Maps are often stuffed full of information and expanding the margins might be one strategy for improving the map’s aesthetics/usefulness. In the base plot parameters, the <code>par(mar = c(5, 4, 4, 4) + .01)</code> is the function. The numbers specify the number of lines of margin to add on the four sides of the plot. Argument values to <code>mar</code> go in the following order: bottom, left, top, right. Or to help myself remember it, I use the mnemonic <strong>b</strong>acon, <strong>l</strong>ettuce, <strong>t</strong>omato on <strong>r</strong>ye to help remember the order. (For those more comfortable in working in inches, look for the <code>mai</code> argument under the help menu.)</p>
 <div class="cell" data-layout-align="center">
 <div class="cell-output-display">
-<div id="fig-base-plotting-intro-margin-dgrm" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center" data-fig-pos="t">
+<div id="fig-base-plotting-intro-margin-dgrm" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-pos="t" data-fig-align="center">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-base-plotting-intro-margin-dgrm-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <a href="../images/margins_mai_plot.png" class="lightbox" data-gallery="quarto-lightbox-gallery-7" title="Figure&nbsp;7: Image showing the approximate default margins given to a plot (phillips2017yarrr?)."><img src="../images/margins_mai_plot.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:50.0%" data-fig-pos="t"></a>
@@ -903,7 +903,7 @@ Figure&nbsp;7: Image showing the approximate default margins given to a plot <sp
 </dl>
 </div>
 <div class="cell-output-display">
-<div id="fig-plotting-base-intro-iceland-margins-1" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center" data-fig-pos="t">
+<div id="fig-plotting-base-intro-iceland-margins-1" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-pos="t" data-fig-align="center">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-plotting-base-intro-iceland-margins-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <a href="../figures/fig-plotting-base-intro-iceland-margins-1-1.png" class="lightbox" data-gallery="quarto-lightbox-gallery-8" title="Figure&nbsp;8: Plot with margins expanded by two lines on each side."><img src="../figures/fig-plotting-base-intro-iceland-margins-1-1.png" class="img-fluid quarto-figure quarto-figure-center figure-img" data-fig-pos="t" width="672"></a>
@@ -924,7 +924,7 @@ Figure&nbsp;8: Plot with margins expanded by two lines on each side.
 <span id="cb4-6"><a href="#cb4-6"></a>     <span class="at">asp =</span> <span class="dv">1</span>)</span>
 <span id="cb4-7"><a href="#cb4-7"></a>)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 <div class="cell-output-display">
-<div id="fig-plotting-base-intro-iceland-margins-2" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center" data-fig-pos="t">
+<div id="fig-plotting-base-intro-iceland-margins-2" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-pos="t" data-fig-align="center">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-plotting-base-intro-iceland-margins-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <a href="../figures/fig-plotting-base-intro-iceland-margins-2-1.png" class="lightbox" data-gallery="quarto-lightbox-gallery-9" title="Figure&nbsp;9: Plot with right margin set to 0."><img src="../figures/fig-plotting-base-intro-iceland-margins-2-1.png" class="img-fluid quarto-figure quarto-figure-center figure-img" data-fig-pos="t" width="672"></a>
@@ -1185,6 +1185,8 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
   });
   clipboard.on('success', onCopySuccess);
   if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+    // For code content inside modals, clipBoardJS needs to be initialized with a container option
+    // TODO: Check when it could be a function (https://github.com/zenorocha/clipboard.js/issues/860)
     const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
       text: getTextToCopy,
       container: window.document.getElementById('quarto-embedded-source-code-modal')
@@ -1193,7 +1195,7 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
   }
     var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
     var mailtoRegex = new RegExp(/^mailto:/);
-      var filterRegex = new RegExp("https:\/\/RobWiederstein\.github\.io\/mapswR\/");
+      var filterRegex = new RegExp('/' + window.location.host + '/');
     var isInternal = (href) => {
         return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
     }
@@ -1295,6 +1297,7 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
       if (window.Quarto?.typesetMath) {
         window.Quarto.typesetMath(note);
       }
+      // TODO in 1.5, we should make sure this works without a callout special case
       if (note.classList.contains("callout")) {
         return note.outerHTML;
       } else {
@@ -1573,7 +1576,7 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 </div>
   </div>
 </footer>
-<script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
+<script>var lightboxQuarto = GLightbox({"selector":".lightbox","descPosition":"bottom","closeEffect":"zoom","loop":false,"openEffect":"zoom"});
 (function() {
   let previousOnload = window.onload;
   window.onload = () => {

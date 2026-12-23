@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.6.40">
+<meta name="generator" content="quarto-1.5.57">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -69,12 +69,12 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dece3bd051e391dd7205a6b15f93dc59.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-ed04999718f06b735b1f8009dce43b94.css" rel="prefetch" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark.css" rel="prefetch" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-3b647ff6961a1cb76cc6edada3106893.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-cd5b18ffbe63931ade57f18def88ab1e.min.css" rel="prefetch" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap.min.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark.min.css" rel="prefetch" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
 <script src="../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
 <link href="../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
 <link href="../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
@@ -318,14 +318,13 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb1-2"><a href="#cb1-2"></a>dsn <span class="ot">&lt;-</span> here<span class="sc">::</span><span class="fu">here</span>(<span class="st">"data/cb_2023_us_state_20m"</span>)</span>
 <span id="cb1-3"><a href="#cb1-3"></a>us <span class="ot">&lt;-</span> sf<span class="sc">::</span><span class="fu">st_read</span>(<span class="at">dsn =</span> dsn, <span class="at">layer =</span> layer)</span>
 <span id="cb1-4"><a href="#cb1-4"></a><span class="co">#&gt; Reading layer `cb_2023_us_state_20m' from data source </span></span>
-<span id="cb1-5"><a href="#cb1-5"></a><span class="co">#&gt;   `/Users/rkw/Dropbox/coding/rproj/mapswR/data/cb_2023_us_state_20m' </span></span>
-<span id="cb1-6"><a href="#cb1-6"></a><span class="co">#&gt;   using driver `ESRI Shapefile'</span></span>
-<span id="cb1-7"><a href="#cb1-7"></a><span class="co">#&gt; Simple feature collection with 52 features and 9 fields</span></span>
-<span id="cb1-8"><a href="#cb1-8"></a><span class="co">#&gt; Geometry type: MULTIPOLYGON</span></span>
-<span id="cb1-9"><a href="#cb1-9"></a><span class="co">#&gt; Dimension:     XY</span></span>
-<span id="cb1-10"><a href="#cb1-10"></a><span class="co">#&gt; Bounding box:  xmin: -179 ymin: 17.9 xmax: 180 ymax: 71.4</span></span>
-<span id="cb1-11"><a href="#cb1-11"></a><span class="co">#&gt; Geodetic CRS:  NAD83</span></span>
-<span id="cb1-12"><a href="#cb1-12"></a>results <span class="ot">&lt;-</span> <span class="fu">capture.output</span>(sf<span class="sc">::</span><span class="fu">st_read</span>(<span class="at">dsn =</span> dsn, <span class="at">layer =</span> layer))</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb1-5"><a href="#cb1-5"></a><span class="co">#&gt;   `/data/projects/r/mapswR/data/cb_2023_us_state_20m' using driver `ESRI Shapefile'</span></span>
+<span id="cb1-6"><a href="#cb1-6"></a><span class="co">#&gt; Simple feature collection with 52 features and 9 fields</span></span>
+<span id="cb1-7"><a href="#cb1-7"></a><span class="co">#&gt; Geometry type: MULTIPOLYGON</span></span>
+<span id="cb1-8"><a href="#cb1-8"></a><span class="co">#&gt; Dimension:     XY</span></span>
+<span id="cb1-9"><a href="#cb1-9"></a><span class="co">#&gt; Bounding box:  xmin: -179 ymin: 17.9 xmax: 180 ymax: 71.4</span></span>
+<span id="cb1-10"><a href="#cb1-10"></a><span class="co">#&gt; Geodetic CRS:  NAD83</span></span>
+<span id="cb1-11"><a href="#cb1-11"></a>results <span class="ot">&lt;-</span> <span class="fu">capture.output</span>(sf<span class="sc">::</span><span class="fu">st_read</span>(<span class="at">dsn =</span> dsn, <span class="at">layer =</span> layer))</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 </div>
 <p>Careful reading of the above output tells you important information about the file. For the sake of speed, it may be tempting to skip this crucial information. The better advice is to review it carefully.</p>
 <div class="callout callout-style-default callout-note callout-titled">
@@ -350,7 +349,7 @@ Note
 <span id="cb2-3"><a href="#cb2-3"></a>sf<span class="sc">::</span><span class="fu">st_write</span>(us, <span class="at">dsn =</span> dsn, <span class="at">append=</span><span class="cn">FALSE</span>)</span>
 <span id="cb2-4"><a href="#cb2-4"></a><span class="co">#&gt; Deleting layer `us' using driver `ESRI Shapefile'</span></span>
 <span id="cb2-5"><a href="#cb2-5"></a><span class="co">#&gt; Writing layer `us' to data source </span></span>
-<span id="cb2-6"><a href="#cb2-6"></a><span class="co">#&gt;   `/Users/rkw/Dropbox/coding/rproj/mapswR/data/us/us.shp' using driver `ESRI Shapefile'</span></span>
+<span id="cb2-6"><a href="#cb2-6"></a><span class="co">#&gt;   `/data/projects/r/mapswR/data/us/us.shp' using driver `ESRI Shapefile'</span></span>
 <span id="cb2-7"><a href="#cb2-7"></a><span class="co">#&gt; Writing 52 features with 9 fields and geometry type Multi Polygon.</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 </div>
 </section>
@@ -396,9 +395,9 @@ Note
 <div class="cell" data-layout-align="center">
 <div class="sourceCode cell-code" id="cb5"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb5-1"><a href="#cb5-1"></a>sf<span class="sc">::</span><span class="fu">sf_extSoftVersion</span>()</span>
 <span id="cb5-2"><a href="#cb5-2"></a><span class="co">#&gt;           GEOS           GDAL         proj.4 GDAL_with_GEOS     USE_PROJ_H </span></span>
-<span id="cb5-3"><a href="#cb5-3"></a><span class="co">#&gt;       "3.11.0"        "3.5.3"        "9.1.0"         "true"         "true" </span></span>
+<span id="cb5-3"><a href="#cb5-3"></a><span class="co">#&gt;       "3.12.1"        "3.8.4"        "9.4.0"         "true"         "true" </span></span>
 <span id="cb5-4"><a href="#cb5-4"></a><span class="co">#&gt;           PROJ </span></span>
-<span id="cb5-5"><a href="#cb5-5"></a><span class="co">#&gt;        "9.1.0"</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb5-5"><a href="#cb5-5"></a><span class="co">#&gt;        "9.4.0"</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 </div>
 </section>
 <section id="crs" class="level3" data-number="1.3.4">
@@ -472,7 +471,7 @@ Note
 <span id="cb12-2"><a href="#cb12-2"></a>     <span class="fu">st_transform</span>(<span class="st">'+proj=longlat +ellps=WGS84 +datum=WGS84 +no_defs +lon_0=-90'</span>) <span class="sc">|&gt;</span> </span>
 <span id="cb12-3"><a href="#cb12-3"></a>    <span class="fu">plot</span>(<span class="at">axes =</span> T)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 <div class="cell-output-display">
-<div id="fig-basics-quick-plot-recenter" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-pos="t" data-fig-align="center">
+<div id="fig-basics-quick-plot-recenter" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center" data-fig-pos="t">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-basics-quick-plot-recenter-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <a href="../figures/fig-basics-quick-plot-recenter-1.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="Figure&nbsp;1: Map of United States with longitude rotated -90 degrees."><img src="../figures/fig-basics-quick-plot-recenter-1.png" class="img-fluid quarto-figure quarto-figure-center figure-img" data-fig-pos="t" width="672"></a>
@@ -522,7 +521,7 @@ Figure&nbsp;1: Map of United States with longitude rotated -90 degrees.
 <h3 data-number="2.1.4" class="anchored" data-anchor-id="plot-1"><span class="header-section-number">2.1.4</span> Plot</h3>
 <div class="cell" data-layout-align="center">
 <div class="cell-output-display">
-<div id="fig-basics-plot-sfg-arrange" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-pos="t" data-fig-align="center">
+<div id="fig-basics-plot-sfg-arrange" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center" data-fig-pos="t">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-basics-plot-sfg-arrange-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <a href="../figures/fig-basics-plot-sfg-arrange-1.png" class="lightbox" data-gallery="quarto-lightbox-gallery-2" title="Figure&nbsp;2: Examples of simple feature geometries."><img src="../figures/fig-basics-plot-sfg-arrange-1.png" class="img-fluid quarto-figure quarto-figure-center figure-img" data-fig-pos="t" width="672"></a>
@@ -577,7 +576,7 @@ Figure&nbsp;2: Examples of simple feature geometries.
 <span id="cb18-2"><a href="#cb18-2"></a><span class="fu">plot</span>(chn<span class="sc">$</span>geometry, <span class="at">axes =</span> T)</span>
 <span id="cb18-3"><a href="#cb18-3"></a><span class="fu">plot</span>(beijing_sfc, <span class="at">add =</span> T, <span class="at">cex =</span> <span class="dv">2</span>, <span class="at">col =</span> <span class="st">"steelblue"</span>, <span class="at">pch =</span> <span class="dv">16</span>)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 <div class="cell-output-display">
-<div id="fig-beijing-plot" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-pos="t" data-fig-align="center">
+<div id="fig-beijing-plot" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center" data-fig-pos="t">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-beijing-plot-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <a href="../figures/fig-beijing-plot-1.png" class="lightbox" data-gallery="quarto-lightbox-gallery-3" title="Figure&nbsp;3: Map of China with Beijing shown as blue point."><img src="../figures/fig-beijing-plot-1.png" class="img-fluid quarto-figure quarto-figure-center figure-img" data-fig-pos="t" width="672"></a>
@@ -758,11 +757,11 @@ Finding CRS
 <span id="cb24-3"><a href="#cb24-3"></a><span class="co">#&gt; # A tibble: 10 × 6</span></span>
 <span id="cb24-4"><a href="#cb24-4"></a><span class="co">#&gt;   crs_code crs_name                         crs_type crs_gcs crs_units crs_proj4</span></span>
 <span id="cb24-5"><a href="#cb24-5"></a><span class="co">#&gt;   &lt;chr&gt;    &lt;chr&gt;                            &lt;chr&gt;      &lt;dbl&gt; &lt;chr&gt;     &lt;chr&gt;    </span></span>
-<span id="cb24-6"><a href="#cb24-6"></a><span class="co">#&gt; 1 3851     NZGD2000 / NZCS2000              project…    4167 m         +proj=lc…</span></span>
-<span id="cb24-7"><a href="#cb24-7"></a><span class="co">#&gt; 2 9191     WGS 84 / NIWA Albers             project…    4326 m         +proj=ae…</span></span>
-<span id="cb24-8"><a href="#cb24-8"></a><span class="co">#&gt; 3 3994     WGS 84 / Mercator 41             project…    4326 m         +proj=me…</span></span>
-<span id="cb24-9"><a href="#cb24-9"></a><span class="co">#&gt; 4 3857     WGS 84 / Pseudo-Mercator         project…    4326 m         +proj=me…</span></span>
-<span id="cb24-10"><a href="#cb24-10"></a><span class="co">#&gt; 5 6932     WGS 84 / NSIDC EASE-Grid 2.0 So… project…    4326 m         +proj=la…</span></span>
+<span id="cb24-6"><a href="#cb24-6"></a><span class="co">#&gt; 1 3857     WGS 84 / Pseudo-Mercator         project…    4326 m         +proj=me…</span></span>
+<span id="cb24-7"><a href="#cb24-7"></a><span class="co">#&gt; 2 6932     WGS 84 / NSIDC EASE-Grid 2.0 So… project…    4326 m         +proj=la…</span></span>
+<span id="cb24-8"><a href="#cb24-8"></a><span class="co">#&gt; 3 6933     WGS 84 / NSIDC EASE-Grid 2.0 Gl… project…    4326 m         +proj=ce…</span></span>
+<span id="cb24-9"><a href="#cb24-9"></a><span class="co">#&gt; 4 3395     WGS 84 / World Mercator          project…    4326 m         +proj=me…</span></span>
+<span id="cb24-10"><a href="#cb24-10"></a><span class="co">#&gt; 5 32758    WGS 84 / UTM zone 58S            project…    4326 m         +proj=ut…</span></span>
 <span id="cb24-11"><a href="#cb24-11"></a><span class="co">#&gt; # ℹ 5 more rows</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 </div>
 </section>
@@ -856,7 +855,7 @@ Finding CRS
 <span id="cb30-3"><a href="#cb30-3"></a><span class="fu">plot</span>(swus<span class="sc">$</span>geometry, <span class="at">col =</span> <span class="fu">c</span>(<span class="st">"red"</span>, <span class="st">"steelblue"</span>, <span class="st">"yellow"</span>), <span class="at">main =</span> <span class="st">"Southwest US"</span>, <span class="at">axes =</span> T)</span>
 <span id="cb30-4"><a href="#cb30-4"></a><span class="fu">plot</span>(bndry_swus<span class="sc">$</span>geometry, <span class="at">add =</span> T, <span class="at">lwd =</span> <span class="dv">5</span>, <span class="at">col =</span> <span class="st">"grey20"</span>)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 <div class="cell-output-display">
-<div id="fig-basics-opgeo-bndry" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-pos="t" data-fig-align="center">
+<div id="fig-basics-opgeo-bndry" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center" data-fig-pos="t">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-basics-opgeo-bndry-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <a href="../figures/fig-basics-opgeo-bndry-1.png" class="lightbox" data-gallery="quarto-lightbox-gallery-5" title="Figure&nbsp;4: Map of New Mexico, Oklahoma, and Texas with border layer widened for emphasis."><img src="../figures/fig-basics-opgeo-bndry-1.png" class="img-fluid quarto-figure quarto-figure-center figure-img" data-fig-pos="t" width="672"></a>
@@ -877,7 +876,7 @@ Figure&nbsp;4: Map of New Mexico, Oklahoma, and Texas with border layer widened 
 <span id="cb31-3"><a href="#cb31-3"></a><span class="fu">plot</span>(txs_buffer<span class="sc">$</span>geometry, <span class="at">axes =</span> T, <span class="at">main =</span> <span class="st">"Texas"</span>)</span>
 <span id="cb31-4"><a href="#cb31-4"></a><span class="fu">plot</span>(txs<span class="sc">$</span>geometry, <span class="at">add =</span> T, <span class="at">col =</span> <span class="st">"steelblue"</span>)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 <div class="cell-output-display">
-<div id="fig-texas-buffer" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-pos="t" data-fig-align="center">
+<div id="fig-texas-buffer" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center" data-fig-pos="t">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-texas-buffer-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <a href="../figures/fig-texas-buffer-1.png" class="lightbox" data-gallery="quarto-lightbox-gallery-6" title="Figure&nbsp;5: Map of Texas with black outline showing buffer."><img src="../figures/fig-texas-buffer-1.png" class="img-fluid quarto-figure quarto-figure-center figure-img" data-fig-pos="t" width="672"></a>
@@ -899,7 +898,7 @@ Figure&nbsp;5: Map of Texas with black outline showing buffer.
 <span id="cb32-3"><a href="#cb32-3"></a><span class="fu">plot</span>(nbrsk<span class="sc">$</span>geometry, <span class="at">axes =</span> T, <span class="at">main =</span> <span class="st">"Nebraska"</span>)</span>
 <span id="cb32-4"><a href="#cb32-4"></a><span class="fu">plot</span>(nbrsk_ctr<span class="sc">$</span>geometry, <span class="at">add =</span> T, <span class="at">cex =</span> <span class="dv">2</span>, <span class="at">pch =</span> <span class="dv">16</span>, <span class="at">col =</span> <span class="st">"steelblue"</span>)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 <div class="cell-output-display">
-<div id="fig-basics-opgeo-centroid" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-pos="t" data-fig-align="center">
+<div id="fig-basics-opgeo-centroid" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center" data-fig-pos="t">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-basics-opgeo-centroid-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <a href="../figures/fig-basics-opgeo-centroid-1.png" class="lightbox" data-gallery="quarto-lightbox-gallery-7" title="Figure&nbsp;6: Map of Nebraska with centroid/point displayed in blue."><img src="../figures/fig-basics-opgeo-centroid-1.png" class="img-fluid quarto-figure quarto-figure-center figure-img" data-fig-pos="t" width="672"></a>
@@ -918,7 +917,7 @@ Figure&nbsp;6: Map of Nebraska with centroid/point displayed in blue.
 <span id="cb33-3"><a href="#cb33-3"></a><span class="fu">plot</span>(flrd<span class="sc">$</span>geometry, <span class="at">axes =</span> T, <span class="at">main =</span> <span class="st">"Florida"</span>)</span>
 <span id="cb33-4"><a href="#cb33-4"></a><span class="fu">plot</span>(flrd_ctr<span class="sc">$</span>geometry, <span class="at">add =</span> T, <span class="at">cex =</span> <span class="dv">2</span>, <span class="at">pch =</span> <span class="dv">16</span>, <span class="at">col =</span> <span class="st">"steelblue"</span>)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 <div class="cell-output-display">
-<div id="fig-basics-opgeo-centroid-fl" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-pos="t" data-fig-align="center">
+<div id="fig-basics-opgeo-centroid-fl" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center" data-fig-pos="t">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-basics-opgeo-centroid-fl-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <a href="../figures/fig-basics-opgeo-centroid-fl-1.png" class="lightbox" data-gallery="quarto-lightbox-gallery-8" title="Figure&nbsp;7: Map of Florida with centroid/point displayed in blue."><img src="../figures/fig-basics-opgeo-centroid-fl-1.png" class="img-fluid quarto-figure quarto-figure-center figure-img" data-fig-pos="t" width="672"></a>
@@ -936,7 +935,7 @@ Figure&nbsp;7: Map of Florida with centroid/point displayed in blue.
 <div class="cell" data-layout-align="center">
 <div class="sourceCode cell-code" id="cb34"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb34-1"><a href="#cb34-1"></a><span class="fu">plot</span>(sf<span class="sc">::</span><span class="fu">st_convex_hull</span>(us[us<span class="sc">$</span>NAME <span class="sc">%in%</span> <span class="fu">c</span>(<span class="st">"Texas"</span>, <span class="st">"California"</span>, <span class="st">"Florida"</span>, <span class="st">"Michigan"</span>), <span class="st">"NAME"</span>]), <span class="at">key.pos =</span> <span class="cn">NULL</span>, <span class="at">main =</span> <span class="st">"CA, TX, FL and MI"</span>)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 <div class="cell-output-display">
-<div id="fig-convex-hull" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-pos="t" data-fig-align="center">
+<div id="fig-convex-hull" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center" data-fig-pos="t">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-convex-hull-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <a href="../figures/fig-convex-hull-1.png" class="lightbox" data-gallery="quarto-lightbox-gallery-9" title="Figure&nbsp;8: Map of California, Texas, Florida and Michigan displayed as convex hulls."><img src="../figures/fig-convex-hull-1.png" class="img-fluid quarto-figure quarto-figure-center figure-img" data-fig-pos="t" width="672"></a>
@@ -972,7 +971,7 @@ Figure&nbsp;8: Map of California, Texas, Florida and Michigan displayed as conve
 <span id="cb35-15"><a href="#cb35-15"></a>    <span class="at">axes =</span> T,</span>
 <span id="cb35-16"><a href="#cb35-16"></a>    <span class="at">main =</span> <span class="st">"Simplified"</span>)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 <div class="cell-output-display">
-<div id="fig-basics-opsgeo-simplify" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-pos="t" data-fig-align="center">
+<div id="fig-basics-opsgeo-simplify" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center" data-fig-pos="t">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-basics-opsgeo-simplify-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <a href="../figures/fig-basics-opsgeo-simplify-1.png" class="lightbox" data-gallery="quarto-lightbox-gallery-10" title="Figure&nbsp;9: Map of Yukon, Alaska, showing loss of detail from simplification."><img src="../figures/fig-basics-opsgeo-simplify-1.png" class="img-fluid quarto-figure quarto-figure-center figure-img" data-fig-pos="t" width="672"></a>
@@ -1003,7 +1002,7 @@ Figure&nbsp;9: Map of Yukon, Alaska, showing loss of detail from simplification.
 <span id="cb37-6"><a href="#cb37-6"></a><span class="co">#&gt; [1] "sf"         "data.frame"</span></span>
 <span id="cb37-7"><a href="#cb37-7"></a><span class="fu">plot</span>(plgn_sf)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 <div class="cell-output-display">
-<div id="fig-basics-affine-poly" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-pos="t" data-fig-align="center">
+<div id="fig-basics-affine-poly" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center" data-fig-pos="t">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-basics-affine-poly-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <a href="../figures/fig-basics-affine-poly-1.png" class="lightbox" data-gallery="quarto-lightbox-gallery-11" title="Figure&nbsp;10: Two polygons with “B” created via affine transfomation."><img src="../figures/fig-basics-affine-poly-1.png" class="img-fluid quarto-figure quarto-figure-center figure-img" data-fig-pos="t" width="672"></a>
@@ -1021,7 +1020,7 @@ Figure&nbsp;10: Two polygons with “B” created via affine transfomation.
 <p>The traditional set operations can be used in clipping geospatial data. They are x or y, the difference between x and y, the intersection of x and y and the union of x and y. The example in Geocomputation for R inspired this plot with the only change being the state of Georgia is used as the polygon.<span class="citation" data-cites="lovelace_geocomputation_2019">(<a href="#ref-lovelace_geocomputation_2019" role="doc-biblioref">Lovelace et al., 2019</a>)</span></p>
 <div class="cell" data-layout-align="center">
 <div class="cell-output-display">
-<div id="fig-venn-georgia-both" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-pos="t" data-fig-align="center">
+<div id="fig-venn-georgia-both" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center" data-fig-pos="t">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-venn-georgia-both-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <a href="../images/venn_georgia_both.png" class="lightbox" data-gallery="quarto-lightbox-gallery-12" title="Figure&nbsp;11: Illustration of two Georgias, the actual one and the one created after affine transformation."><img src="../images/venn_georgia_both.png" class="img-fluid quarto-figure quarto-figure-center figure-img" data-fig-pos="t" width="2400"></a>
@@ -1036,7 +1035,7 @@ Figure&nbsp;11: Illustration of two Georgias, the actual one and the one created
 <div class="cell" data-layout-align="center">
 <div class="sourceCode cell-code" id="cb38"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb38-1"><a href="#cb38-1"></a>knitr<span class="sc">::</span><span class="fu">include_graphics</span>(<span class="st">"../images/venn_georgia_all.png"</span>)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 <div class="cell-output-display">
-<div id="fig-basics-opgeo-clip-us" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-pos="t" data-fig-align="center">
+<div id="fig-basics-opgeo-clip-us" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center" data-fig-pos="t">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-basics-opgeo-clip-us-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <a href="../images/venn_georgia_all.png" class="lightbox" data-gallery="quarto-lightbox-gallery-13" title="Figure&nbsp;12: Illustration of the difference between two Georgias using spatial clipping."><img src="../images/venn_georgia_all.png" class="img-fluid quarto-figure quarto-figure-center figure-img" data-fig-pos="t" width="2400"></a>
@@ -1428,6 +1427,8 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
   });
   clipboard.on('success', onCopySuccess);
   if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+    // For code content inside modals, clipBoardJS needs to be initialized with a container option
+    // TODO: Check when it could be a function (https://github.com/zenorocha/clipboard.js/issues/860)
     const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
       text: getTextToCopy,
       container: window.document.getElementById('quarto-embedded-source-code-modal')
@@ -1436,7 +1437,7 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
   }
     var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
     var mailtoRegex = new RegExp(/^mailto:/);
-      var filterRegex = new RegExp("https:\/\/RobWiederstein\.github\.io\/mapswR\/");
+      var filterRegex = new RegExp('/' + window.location.host + '/');
     var isInternal = (href) => {
         return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
     }
@@ -1538,6 +1539,7 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
       if (window.Quarto?.typesetMath) {
         window.Quarto.typesetMath(note);
       }
+      // TODO in 1.5, we should make sure this works without a callout special case
       if (note.classList.contains("callout")) {
         return note.outerHTML;
       } else {
@@ -1816,7 +1818,7 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 </div>
   </div>
 </footer>
-<script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
+<script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","selector":".lightbox","loop":false,"openEffect":"zoom","descPosition":"bottom"});
 (function() {
   let previousOnload = window.onload;
   window.onload = () => {
