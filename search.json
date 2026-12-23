@@ -1909,7 +1909,7 @@
     "href": "plotting/051-plotting.html#dark",
     "title": "Basics",
     "section": "6.2 Dark",
-    "text": "6.2 Dark\n\nleaflet(options = leafletOptions(zoomControl = FALSE,\n                                 minZoom = 14, \n                                 maxZoom = 16,\n                                 dragging = TRUE)) %&gt;% \n    addProviderTiles(\"Stadia.AlidadeSmoothDark\") %&gt;% \n    setView(-71.0382679, 42.3489054, zoom = 14) %&gt;% \n    addMarkers(-71.0382679, 42.3489054, popup = \"Center of map!\") %&gt;%\n    setMaxBounds(lng1 = -71.13, lat1 = 42.24, lng2 = -70.93, lat2 = 42.44)\n\n\n\n\n\n\n\nFigure 11: Leaflet map with dark tiles.",
+    "text": "6.2 Dark\nA tile layer that isn’t in leaflet.providers can be added by passing its URL to addTiles(). Here, Esri’s dark gray tiles are used because they don’t require an API key.\n\nesri_dark &lt;- paste0(\n    \"https://server.arcgisonline.com/ArcGIS/rest/services/\",\n    \"Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}\"\n)\nleaflet(options = leafletOptions(zoomControl = FALSE,\n                                 minZoom = 14, \n                                 maxZoom = 16,\n                                 dragging = TRUE)) %&gt;% \n    addTiles(esri_dark, attribution = \"Tiles &copy; Esri\") %&gt;% \n    setView(-71.0382679, 42.3489054, zoom = 14) %&gt;% \n    addMarkers(-71.0382679, 42.3489054, popup = \"Center of map!\") %&gt;%\n    setMaxBounds(lng1 = -71.13, lat1 = 42.24, lng2 = -70.93, lat2 = 42.44)\n\n\n\n\n\n\n\nFigure 11: Leaflet map with dark tiles.",
     "crumbs": [
       "Plotting",
       "Interactive Maps",
