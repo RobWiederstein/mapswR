@@ -28,3 +28,4 @@ data-raw/
 _freeze/
 todo.md
 docs/
+*_cache/
