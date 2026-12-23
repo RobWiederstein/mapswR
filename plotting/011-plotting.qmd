@@ -2,6 +2,8 @@
 title: "Elements"
 ---
 
+
+
 ```{r}
 #| label: fig-plotting-overview-elements
 #| fig-cap: "A basic map of Hawaii prepared with `ggplot2` to show common elements in maps.  Prepared after review of and modeled on a similar graph by ArcGIS.[@ingram_cartography_2021]"

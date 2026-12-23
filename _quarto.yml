@@ -1,14 +1,25 @@
 project:
   type: website
   output-dir: docs
-  #resources:
+  resources:
+    - "images/"
   preview:
     port: 3333
-  # render:
-  #   - "index.qmd"
-  #   - "basics/"
-  #   - "plotting/"
-  #   - "!advanced/"
+  render:
+    - "index.qmd"
+    - "basics/"
+    - "advanced/"
+    - "references/"
+    - "plotting/index.qmd"
+    - "plotting/01[0-9]-plotting.qmd" #general
+    - "plotting/02[0-9]-plotting.qmd" #base
+    - "plotting/03[0-9]-plotting.qmd" #ggplot2
+    - "plotting/04[0-9]-plotting.qmd" #tmap
+    - "plotting/05[0-9]-plotting.qmd" #leaflet
+    - "plotting/06[0-9]-plotting.qmd" #mapview
+    - "plotting/07[0-9]-plotting.qmd" #mapdeck
+    - "plotting/08[0-9]-plotting.qmd" #flowmapblue
+    - "plotting/09[0-9]-plotting.qmd" #shiny
     
 website:
   title: "Maps with R"
@@ -102,7 +113,6 @@ website:
             - text: "016: Binning"
               file: plotting/016-plotting.qmd
         - section: "Static Maps"
-          file: plotting/static_maps.qmd
           contents:
             - text: "020: base"
               file: plotting/020-plotting.qmd

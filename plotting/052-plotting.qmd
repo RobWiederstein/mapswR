@@ -55,12 +55,18 @@ The first step is to retrieve the data from the ACS.  The `tidycensus` package i
  
 
 ```{r}
+#| eval: FALSE
 # census_api_key("YOUR KEY GOES HERE", install = TRUE)
 get_acs(
     geography = "state",
     variables = c("DP05_0001", "DP05_0029"),
     year = 2020
 ) -> acs_2020
+```
+
+```{r}
+#| include: FALSE
+acs_2020 <- readRDS(here::here("data/acs_2020.rds"))
 ```
 
 # Convert to Ratio

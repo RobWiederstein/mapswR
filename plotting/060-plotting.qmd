@@ -29,6 +29,16 @@ library(magrittr)
 library(sf)
 ```
 
+The default CartoDB basemaps now require an API key, so basemaps that don't need one are set here.
+
+```{r}
+#| cache: FALSE
+mapviewOptions(basemaps = c(
+  "Esri.WorldGrayCanvas", "OpenStreetMap", "Esri.WorldImagery",
+  "Esri.WorldStreetMap", "OpenTopoMap"
+))
+```
+
 
 # Basic Plot
 
@@ -37,7 +47,10 @@ The first default plot is rendered with a simple invocation of the main function
 ```{r}
 #| label: "fig-default"
 #| fig.cap: "The default mapview plot."
-mapview::mapview()
+# OpenStreetMap first: the gray basemap has no tiles at this zoom level
+mapview::mapview(
+  map.types = union("OpenStreetMap", mapviewGetOption("basemaps"))
+)
 ```
 
 The `franconia` dataset which ships with the `mapview` package is a simple dataset of the Franconia region in Germany. The dataset is used for the polygon and fill aspects of the mapping examples.
@@ -157,6 +170,7 @@ mapviewOptions()
 To reset the options, the default option can be set to TRUE.
 
 ```{r}
+#| eval: FALSE
 mapviewOptions(default = TRUE)
 ```
 
@@ -209,7 +223,7 @@ Intervals were cut using the "Fisher-Jenks" algorithm within the 'classInt` pack
 The `colorspace` package is used to generate the color palette.
 
 ```{r}
-(clrs <- colorspace::sequential_hcl(n = 5, palette = "mint", rev = TRUE))
+(clrs <- colorspace::sequential_hcl(n = 5, palette = "mint", rev = TRUE)) 
 ```
 
 ## Map
@@ -217,13 +231,14 @@ The `colorspace` package is used to generate the color palette.
 ```{r}
 #| label: "fig-atlanta-map-1"
 #| fig.cap: "The Atlanta dataset with the 'estimate_median_age' colored."
+#| eval: TRUE
 #| cache: FALSE
 library(mapswrData)
 data(atlanta)
 mapview::mapview(atlanta, 
         zcol = "estimate_median_age", 
-        at = brks, 
-        col.regions = clrs, 
+        at = c(17.30, 29.85, 35.15, 40.65, 47.40, 68.00), 
+        col.regions = c("#E0F2E6", "#9FCEBA", "#64A79A", "#1B817F", "#005D67"), 
         col.alpha = .65)
 ```
 

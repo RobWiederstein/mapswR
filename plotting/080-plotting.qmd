@@ -1,6 +1,8 @@
 ---
 title: "FlowmapBlue"
 cache: FALSE
+resources:
+  - "080-*.html"
 ---
 
 # Objective
@@ -87,7 +89,7 @@ flowmap <- flowmapblue(
 #| echo: FALSE
 htmlwidgets::saveWidget(
   flowmap, 
-  "../_site/plotting/080-kberg.html"
+  "080-kberg.html"
 )
 shiny::tags$iframe(
   src = "../plotting/080-kberg.html", 
@@ -150,7 +152,7 @@ flowmapblue(
 #| echo: FALSE
 htmlwidgets::saveWidget(
   flowmap, 
-  "../_site/plotting/080-flowmap.html")
+  "080-flowmap.html")
 shiny::tags$iframe(
   src = "../plotting/080-flowmap.html", 
   width = "100%", 
@@ -192,7 +194,7 @@ tribble(
 flowmap <- flowmapblue(
 	locations = sites,
 	flows = flows,
-	mapboxAccessToken = Sys.getenv('MAPBOX_API_TOKEN'),
+	mapboxAccessToken = Sys.getenv('MAPBOX'),
 	clustering = TRUE,
 	darkMode = TRUE,
 	animation = FALSE
@@ -203,7 +205,7 @@ flowmap <- flowmapblue(
 #| label: fig-flowmap-animated
 #| fig-cap: "Animated Flowmap."
 #| echo: FALSE
-htmlwidgets::saveWidget(flowmap, "../_site/plotting/080-animated.html")
+htmlwidgets::saveWidget(flowmap, "080-animated.html")
 shiny::tags$iframe(
   src = "../plotting/080-animated.html", 
   width = "100%", 
@@ -229,7 +231,7 @@ flowmapblue(
 #| label: fig-flowmapblue-commuters
 #| fig-cap: "Washington D.C. Inbound Commuters."
 #| echo: FALSE
-htmlwidgets::saveWidget(flowmap, "../_site/plotting/080-commuters.html")
+htmlwidgets::saveWidget(flowmap, "080-commuters.html")
 shiny::tags$iframe(
   src = "../plotting/080-commuters.html", 
   width = "100%", 
@@ -255,7 +257,7 @@ flowmapblue(
 #| label: fig-flowmapblue_migration
 #| fig-cap: "Interstate Taxpayer Migration."
 #| echo: FALSE
-htmlwidgets::saveWidget(flowmap, "../_site/plotting/080-txpyr_migration.html")
+htmlwidgets::saveWidget(flowmap, "080-txpyr_migration.html")
 shiny::tags$iframe(
   src = "../plotting/080-txpyr_migration.html", 
   width = "100%", 
@@ -282,7 +284,7 @@ flowmap <- flowmapblue(
 #| label: fig-flowmapblue_bikesharing
 #| fig-cap: "Capital Bikeshare Rides September, 2024."
 #| echo: FALSE
-htmlwidgets::saveWidget(flowmap, "../_site/plotting/080-bkshr_riders.html")
+htmlwidgets::saveWidget(flowmap, "080-bkshr_riders.html")
 shiny::tags$iframe(
   src = "../plotting/080-bkshr_riders.html", 
   width = "100%", 
